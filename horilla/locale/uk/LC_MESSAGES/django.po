@@ -13851,8 +13851,8 @@ msgstr "HR"
 msgid "Please login to access the dashboard."
 msgstr "Будь ласка, увійдіть для доступу до панелі приладів."
 
-msgid "e.g. adam.luis@techqrt.com"
-msgstr "напр. adam.luis@techqrt.com"
+msgid "e.g. adam.luis@example.com"
+msgstr "напр. adam.luis@example.com"
 
 msgid "Sign In"
 msgstr "Вхід"

@@ -13671,8 +13671,8 @@ msgstr "人資"
 msgid "Please login to access the dashboard."
 msgstr "請登入以存取儀表板。"
 
-msgid "e.g. adam.luis@techqrt.com"
-msgstr "例如：adam.luis@techqrt.com"
+msgid "e.g. adam.luis@example.com"
+msgstr "例如：adam.luis@example.com"
 
 msgid "Sign In"
 msgstr "登入"

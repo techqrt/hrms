@@ -13918,8 +13918,8 @@ msgstr "RH"
 msgid "Please login to access the dashboard."
 msgstr "Por favor, faça login para acessar o painel."
 
-msgid "e.g. adam.luis@techqrt.com"
-msgstr "ex.: adam.luis@techqrt.com"
+msgid "e.g. adam.luis@example.com"
+msgstr "ex.: adam.luis@example.com"
 
 msgid "Sign In"
 msgstr "Iniciar sessão"

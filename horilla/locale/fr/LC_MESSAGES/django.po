@@ -14016,8 +14016,8 @@ msgstr "RH"
 msgid "Please login to access the dashboard."
 msgstr "Veuillez vous connecter pour accéder au tableau de bord."
 
-msgid "e.g. adam.luis@techqrt.com"
-msgstr "ex. adam.luis@techqrt.com"
+msgid "e.g. adam.luis@example.com"
+msgstr "ex. adam.luis@example.com"
 
 msgid "Sign In"
 msgstr "Se connecter"

@@ -3,8 +3,6 @@
 Free and open source HR software. Recruitment, onboarding, attendance, leave, payroll, performance, assets and helpdesk in one Django application.
 
 - **Source:** https://github.com/horilla/horilla-hr
-- **Docs:** https://docs.techqrt.com
-- **Website:** https://www.techqrt.com
 - **License:** LGPL-2.1
 
 __NOTICE__
@@ -212,4 +210,3 @@ An image that builds but does not run cannot be published.
 ## Support
 
 - Issues: https://github.com/horilla/horilla-hr/issues
-- Documentation: https://docs.techqrt.com

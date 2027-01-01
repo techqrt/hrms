@@ -12,8 +12,6 @@ schema_view = get_schema_view(
         title="HR API",
         default_version="v1",
         description="API documentation for HRMS. Click the 'Authorize' button at the top to authenticate.",
-        terms_of_service="https://www.techqrt.com/terms/",
-        contact=openapi.Contact(email="support@techqrt.com"),
         license=openapi.License(name="BSD License"),
     ),
     public=settings.DEBUG,

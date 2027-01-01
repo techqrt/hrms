@@ -13737,8 +13737,8 @@ msgstr "الموارد البشرية"
 msgid "Please login to access the dashboard."
 msgstr "يرجى تسجيل الدخول للوصول إلى لوحة التحكم."
 
-msgid "e.g. adam.luis@techqrt.com"
-msgstr "مثال: adam.luis@techqrt.com"
+msgid "e.g. adam.luis@example.com"
+msgstr "مثال: adam.luis@example.com"
 
 msgid "Sign In"
 msgstr "تسجيل الدخول"

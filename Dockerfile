@@ -135,8 +135,6 @@ LABEL org.opencontainers.image.title="Horilla HR" \
       org.opencontainers.image.revision="${VCS_REF}" \
       org.opencontainers.image.created="${BUILD_DATE}" \
       org.opencontainers.image.source="https://github.com/horilla/horilla-hr" \
-      org.opencontainers.image.url="https://www.techqrt.com" \
-      org.opencontainers.image.documentation="https://docs.techqrt.com" \
       org.opencontainers.image.vendor="Horilla" \
       org.opencontainers.image.licenses="LGPL-2.1"
 

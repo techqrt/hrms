@@ -15420,7 +15420,7 @@ msgstr ""
 msgid "Please login to access the dashboard."
 msgstr "请登录以访问仪表板。"
 
-msgid "e.g. adam.luis@techqrt.com"
+msgid "e.g. adam.luis@example.com"
 msgstr ""
 
 msgid "Sign In"
