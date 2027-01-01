@@ -134,6 +134,14 @@ def metrics(request):
 
 
 urlpatterns = [
+    # Browsers request /favicon.ico for pages that declare no icon of their own.
+    path(
+        "favicon.ico",
+        RedirectView.as_view(
+            url=f"{settings.STATIC_URL.rstrip('/')}/favicons/favicon.ico",
+            permanent=False,
+        ),
+    ),
     path("admin/", admin.site.urls),
     # django.contrib.auth.urls is here for the password_reset_* routes its forms
     # and mails reverse. Its /accounts/login/ renders registration/login.html,
