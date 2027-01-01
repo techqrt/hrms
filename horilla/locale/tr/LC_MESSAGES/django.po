@@ -13858,8 +13858,8 @@ msgstr "İK"
 msgid "Please login to access the dashboard."
 msgstr "Lütfen giriş yaparak kontrol paneline erişin."
 
-msgid "e.g. adam.luis@horilla.com"
-msgstr "örn. adam.luis@horilla.com"
+msgid "e.g. adam.luis@techqrt.com"
+msgstr "örn. adam.luis@techqrt.com"
 
 msgid "Sign In"
 msgstr "Giriş Yap"

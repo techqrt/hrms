@@ -20,16 +20,16 @@ logger = logging.getLogger(__name__)
 # (user email, group name, company name)
 # Keep this small — enough to demo Roles & Permissions and company-scoped access.
 DEMO_ROLE_ASSIGNMENTS = (
-    ("alexander.smith@horilla.com", "Asset Manager", "Your Company"),
-    ("alexander.smith@horilla.com", "Asset Manager", "Your Company Inc."),
-    ("michael.brown@horilla.com", "HR Manager", "Your Company"),
-    ("sarah.anderson@horilla.com", "Payroll Manager", "Your Company"),
-    ("emily.clark@horilla.com", "Leave Manager", "Your Company"),
-    ("jessica.evans@horilla.com", "Attendance Manager", "Your Company"),
-    ("benjamin.parker@horilla.com", "Recruiter", "Your Company Ltd."),
-    ("lily.campbell@horilla.com", "Helpdesk Agent", "Your Company Inc."),
-    ("matthew.harris@horilla.com", "Performance Manager", "Your Company"),
-    ("david.king@horilla.com", "Project Manager", "Your Company"),
+    ("alexander.smith@techqrt.com", "Asset Manager", "Your Company"),
+    ("alexander.smith@techqrt.com", "Asset Manager", "Your Company Inc."),
+    ("michael.brown@techqrt.com", "HR Manager", "Your Company"),
+    ("sarah.anderson@techqrt.com", "Payroll Manager", "Your Company"),
+    ("emily.clark@techqrt.com", "Leave Manager", "Your Company"),
+    ("jessica.evans@techqrt.com", "Attendance Manager", "Your Company"),
+    ("benjamin.parker@techqrt.com", "Recruiter", "Your Company Ltd."),
+    ("lily.campbell@techqrt.com", "Helpdesk Agent", "Your Company Inc."),
+    ("matthew.harris@techqrt.com", "Performance Manager", "Your Company"),
+    ("david.king@techqrt.com", "Project Manager", "Your Company"),
 )
 
 

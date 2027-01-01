@@ -123,7 +123,7 @@ python manage.py runserver
 
 For detailed installation instructions, configuration guides, and platform-specific setup instructions, please visit our comprehensive documentation:
 
-### 📖 [Complete Installation Guide → docs.horilla.com/technical/v2.0/ ](https://docs.horilla.com/technical/v2.0/)
+### 📖 [Complete Installation Guide → docs.techqrt.com/technical/v2.0/ ](https://docs.techqrt.com/technical/v2.0/)
 
 Our documentation includes:
 - **Step-by-step installation** for all supported platforms
@@ -133,12 +133,12 @@ Our documentation includes:
 - **Troubleshooting** common issues
 - **Advanced configuration** options
 
-<!-- Need help? Check out the [Installation FAQ](https://docs.horilla.com) or reach out to our [community support](#-support). -->
+<!-- Need help? Check out the [Installation FAQ](https://docs.techqrt.com) or reach out to our [community support](#-support). -->
 
 ## 🚀 Deployment
 
 For production deployment guides including Nginx, Apache, and cloud platforms:
-### 📖 [Deployment Guide → docs.horilla.com/technical/v2.0/doc/deployment/nginx-gunicorn](https://docs.horilla.com/technical/v2.0/doc/deployment/nginx-gunicorn)
+### 📖 [Deployment Guide → docs.techqrt.com/technical/v2.0/doc/deployment/nginx-gunicorn](https://docs.techqrt.com/technical/v2.0/doc/deployment/nginx-gunicorn)
 
 
 ## 🤝 Contributing
@@ -198,7 +198,7 @@ Please report security vulnerabilities via [GitHub Private Vulnerability Reporti
 
 ### Community Support
 
-- 📖 **Documentation**: [docs.horilla.com](https://docs.horilla.com)
+- 📖 **Documentation**: [docs.techqrt.com](https://docs.techqrt.com)
 - 💬 **GitHub Discussions**: [GitHub Discussions](https://github.com/horilla/horilla-hr/discussions)
 - 🐛 **Bug Reports**: [GitHub Issues](https://github.com/horilla/horilla-hr/issues)
 - ✨ **Feature Requests**: [GitHub Issues](https://github.com/horilla/horilla-hr/issues)
@@ -206,8 +206,8 @@ Please report security vulnerabilities via [GitHub Private Vulnerability Reporti
 ### Professional Support
 
 For enterprise support, custom development, and consulting services:
-- 📧 **Email**: support@horilla.com
-- 🌐 **Website**: [www.horilla.com](https://www.horilla.com)
+- 📧 **Email**: support@techqrt.com
+- 🌐 **Website**: [www.techqrt.com](https://www.techqrt.com)
 
 
 ## 📄 License

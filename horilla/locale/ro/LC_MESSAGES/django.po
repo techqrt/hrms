@@ -13922,8 +13922,8 @@ msgstr "HR"
 msgid "Please login to access the dashboard."
 msgstr "Autentificați-vă pentru a accesa tabloul de bord."
 
-msgid "e.g. adam.luis@horilla.com"
-msgstr "ex. adam.luis@horilla.com"
+msgid "e.g. adam.luis@techqrt.com"
+msgstr "ex. adam.luis@techqrt.com"
 
 msgid "Sign In"
 msgstr "Autentificare"
